@@ -1,0 +1,44 @@
+```json
+[
+    {
+        "jautājums": "Kāds ir Volkswagen Golf IV tehniskās apskates derīguma termiņš?",
+        "A": "Līdz nākamajam gadam",
+        "B": "Līdz šī gada beigām",
+        "C": "Līdz diviem gadiem",
+        "D": "Līdz nākamā mēneša beigām",
+        "pareizā_atbilde": "A"
+    },
+    {
+        "jautājums": "Kādas riepas ir uzstādītas Volkswagen Golf IV?",
+        "A": "Vasaras riepas",
+        "B": "Jaunas ziemas riepas",
+        "C": "Lietotas ziemas riepas",
+        "D": "Vasaras un ziemas riepas",
+        "pareizā_atbilde": "B"
+    },
+    {
+        "jautājums": "Kādas ir Volkswagen Golf IV bremžu sistēmas īpašības?",
+        "A": "Bremžu diski un kluči ir nomainīti",
+        "B": "Bremžu diski ir nolietoti",
+        "C": "Bremžu kluči ir jāmaina",
+        "D": "Bremžu sistēma ir bojāta",
+        "pareizā_atbilde": "A"
+    },
+    {
+        "jautājums": "Kāds ir Volkswagen Golf IV stāvoklis?",
+        "A": "Tehniski ļoti labā stāvoklī",
+        "B": "Nepieciešama remonts",
+        "C": "Vidēji labā stāvoklī",
+        "D": "Sliktā stāvoklī",
+        "pareizā_atbilde": "A"
+    },
+    {
+        "jautājums": "Kāds ir Volkswagen Golf IV galvenais ieguvums, saskaņā ar tekstu?",
+        "A": "Augstas izmaksas",
+        "B": "Droša mašīna bez liekām izmaksām",
+        "C": "Liels degvielas patēriņš",
+        "D": "Bojāta elektronika",
+        "pareizā_atbilde": "B"
+    }
+]
+```
